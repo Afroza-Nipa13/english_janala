@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- daisy UI -->
+    <link 
+    href="https://cdn.jsdelivr.net/npm/daisyui@5" 
+    rel="stylesheet" type="text/css" />
+<script 
+src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+</script>
+<!-- hind shiliguri -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!--poppins font  -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<!-- fontawesome link -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!-- sweet alert -->
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<style>
+    .poppins {
+  font-family: "Poppins", sans-serif;
+  
+}
+
+.hind-siliguri-medium {
+  font-family: "Hind Siliguri", sans-serif;
+ 
+}
+.active{
+  background-color: #4835c7;
+  color: white;
+
+
+  
+}
+
+html{
+
+  scroll-behavior: smooth;
+}
+
+
+</style>
+    <title>English জানালা </title>
+</head>
+<body class="relative poppins hind-siliguri-medium">
+   <header>
+    <nav id="nav-bar" class="fixed top-0 right-0 left-0 border-b-1 border-gray-400 z-50">
+        <div class="navbar bg-gradient-to-r from-gray-50 via-gray-300 to-gray-100 opacity-95 shadow-sm px-3">
+            <div class="navbar-start">
+              <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                
+              </div>
+              <h2 class="flex text-lg font-bold poppins">English <img class="w-8" src="./assets/logo.png" alt=""> জানালা</h2>
+            </div>
+            
+            <div class="navbar-end gap-2">
+              <button >
+                <a id="faqBtn" href="#askedQuestion" class="btn  bg-base-100 flex border-blue-600 hover:bg-[#422AD5] cursor-pointer" ><img class="" src="./assets/fa-circle-question.png" alt="">
+                FAQ</a></button>
+              
+                <button>
+                  <a id="learnBtn" href="#vocabulary-container" class="btn bg-base-100 border-blue-600 hover:bg-[#422AD5] cursor-pointer">
+                <img src="./assets/fa-book-open.png" alt="">
+                Learn</a></button>
+              
+                <button id="logoutBtn" class="btn bg-base-100 border-blue-600 hover:bg-[#422AD5] cursor-pointer">
+                <img src="./assets/fa-arrow-right-from-bracket.png" alt="">
+                Log Out</button>
+            </div>
+          </div>
+    </nav>
+    <section id="hero">
+        <div class="hero bg-white min-h-screen mx-auto w-11/12">
+            <div class="hero-content flex-col lg:flex-row-reverse">
+              <div class="image lg:text-left">
+                <img src="./assets/hero-student.png" alt="">
+              </div>
+              <div class="card bg-base-100 shrink-0 w-[50%]">
+                <div class="card-body gap-3">
+                    
+                  <fieldset class="">
+                    <h1 class="text-5xl font-extrabold poppins pb-5 mb-2"><span class="text-[#00BCFF]">English</span> is Easy!!</h1>
+                    <p class="text-black text-lg space-y-2 font-semibold mb-3">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+                    <label class="fieldset-label mb-2">Enter your name</label>
+                    
+                    <input id="nameInput" type="text" class="input mb-2" placeholder="Name" />
+                    
+                    <label  class="fieldset-label mb-2">Password</label>
+                    
+                    <input id="passwordInput" type="password" class="input" placeholder="Password" />
+                    <p class="text-gray-400 text-sm">Password is 123456</p>
+                    <div>
+                        <button id="login" class="btn px-5 bg-[#422AD5] border-none text-white mt-4">Get Started</button>
+                    </div>
+                    
+                  </fieldset>
+                </div>
+              </div>
+            </div>
+          </div>
+    </section>
+   </header>
+   <main>
+
+<section id="vocabulary-container" class="mt-24 pt-20">
+    <h1 class="text-4xl font-bold text-black text-center justify-center py-5"><span class="text-[#00BCFF]">Let's Learn </span> Vocabularies</h1>
+    
+     <section>
+        <nav id="category-container" class="w-11/12 flex  bg-white justify-center mx-auto my-5 gap-2 py-10">
+<!-- dynamically placed button -->
+         
+        </nav>
+    </section>
+   <section id="loader" class="text-center py-10 hidden">
+    
+
+<span class="loading loading-ball loading-xl text-blue-600"></span>
+
+
+   </section>     
+        <section id="word-container" class="w-11/12 grid grid-cols-3 gap-2 bg-base-200 mx-auto py-5 px-3">
+            
+            <div id="alternativeText" class="col-span-full text-center flex flex-col justify-center items-center py-20">
+                <p class="text-sm text-gray-400 text-center mb-4">আপনি এখনো কোন Lesson Select করেননি</p>
+            <h2 class="text-4xl font-medium text-center">একটি Lesson Select করুন।</h2>
+            </div>
+            </section>
+            
+</section>
+
+<!-- Open the modal using ID.showModal() method -->
+<!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+<dialog id="word_details" class="modal">
+  <div class="modal-box">
+    <div id="wordDetailsContainer">
+
+    </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn bg-blue-600 text-white">Complete learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<section id="askedQuestion" class="pt-20">
+  <h1 class="text-4xl font-bold text-black text-center justify-center p-5 my-15"><span class="text-[#00BCFF]">Frequently </span> Asked Question</h1>
+  
+   <section class="w-11/12  gap-2 mx-auto">
+          
+          <div class="col-span-full flex flex-col justify-center items-center gap-3 py-5">
+            <div class="collapse collapse-arrow bg-base-200 border border-base-300">
+              <input type="radio" name="my-accordion-2" checked="checked" />
+              <div class="collapse-title font-semibold">the difference between `var`, `let`, and `const`</div>
+              <div class="collapse-content text-sm"> Var, let, const all are used for variable declaration. But there is some differences between them.
+                <p><span class="font-semibold">var:</span> Declare variables with function or global scop and redeclaration and updates within the same scop.</p>
+              <p><span class="font-semibold">let:</span> Declare variables with block scop,allowing updates.
+                But no re-declaration with same scop.
+              </p>
+            <p><span class="font-semibold">const:</span> Declare variables with block scop that cannot be reassigned after initial assignment.</p> </div>
+            </div>
+            <div class="collapse collapse-arrow bg-base-200 border border-base-300">
+              <input type="radio" name="my-accordion-2" />
+              <div class="collapse-title font-semibold">the difference between `map()`, `forEach()`, and `filter()`</div>
+              <div class="collapse-content text-sm">
+                <p><span class="font-semibold">map():</span>It works into a function like loop and return a new array as per the condition applies.</p>
+                <p><span class="font-semibold">forEach():</span>forEach is also doing the same thing like map.But i will not return anything</p>
+                <p><span class="font-semibold">filter():</span>The filter method receives a function as parameter.It will return new array according the condition.</p>
+              
+              </div>
+            </div>
+            <div class="collapse collapse-arrow bg-base-200 border border-base-300">
+              <input type="radio" name="my-accordion-2" />
+              <div class="collapse-title font-semibold">explain arrow functions and how they are different from regular functions</div>
+              <div class="collapse-content text-sm">arrow function is shorter and easier and simple.it defined using the => syntax.arrow function don't allow duplicate named parameter.
+              They are not hoisted like regular function declaration.They are treated like variables.Regular function has it's own arguments object, But arrow function doesn't have.Regular function depends on calling context, on the other hand arrow functions inherits from it's surrounding scope. </div>
+            </div>  
+            <div class="collapse collapse-arrow bg-base-200 border border-base-300">
+              <input type="radio" name="my-accordion-2" />
+              <div class="collapse-title font-semibold">how JavaScript Promises work?</div>
+              <div class="collapse-content text-sm">A promise object is like a automated message.It represents a pending state must be fulfilled at some point later.When creating a new promise we need to pass callback() function.It will be called two arguments 1.the resolve() and 2.the reject() function.Depending on the result of promise either  resolve() or reject() will be called to end the pending stage. </div>
+            </div>  
+            <div class="collapse collapse-arrow bg-base-200 border border-base-300">
+              <input type="radio" name="my-accordion-2" />
+              <div class="collapse-title font-semibold">how closures work in JavaScript?</div>
+              <div class="collapse-content text-sm">A closure is a function . It has access to the parent scope,after the parent function closed. </div>
+            </div>  
+          </div>
+          </section>
+          
+</section>
+   
+</main>
+ <footer id="footer" class="">
+    <footer class="flex justify-between pt-20 mx-auto sm:footer-horizontal bg-white border-t-2 border-[#FFEBEB] text-base-content p-10">
+        <nav>
+            <h6 class="flex text-lg font-bold poppins">English <img class="w-8" src="./assets/logo.png" alt=""> জানালা</h6>
+
+            <p class="text-sm text-black font-semibold">ইংরেজি শিখুন সহজে <br>
+            Providing ED-Tech Applications since 2025</p>
+        </nav>
+       
+        <nav>
+          <h6 class=" text-gray-400 font-semibold">Follow Us</h6>
+          <div class="grid grid-flow-col justify-center items-center gap-4">
+            <a href="https://www.facebook.com/" target="_blank">
+             <img  class="cursor-pointer" src="./assets/fb-thumb.png" alt="">
+            </a>
+            <a href="https://www.youtube.com/" target="_blank">
+              <img  class="cursor-pointer" src="./assets/youtube-thumb.png" alt="">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank">
+              <img  class="cursor-pointer" src="./assets/instagram-thumb.png" alt="">
+            </a>
+            <a href="https://github.com/Programming-Hero-Web-Course4/b10-test-Afroza-Nipa13" target="_blank">
+              <img  class="cursor-pointer" src="./assets/github-thumb.png" alt="">
+            </a>
+          </div>
+        </nav>
+      </footer>
+ </footer>  
+  <script src="script/script.js"></script> 
+  <script>
+    // function faqBtn(){
+    //   document.getElementById("askedQuestion");
+    // }
+  </script>
+</body>
+</html>
